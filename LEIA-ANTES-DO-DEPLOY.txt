@@ -1,0 +1,14 @@
+LOBOISOMEM ONLINE - CONTAS
+
+Este pacote está achatado: ao extrair, index.html, api/, lib/, package.json e vercel.json ficam diretamente na pasta principal.
+
+Na Vercel:
+1. Configure Root Directory para a pasta que contém este index.html (não selecione uma pasta acima/abaixo).
+2. Framework Preset: Other.
+3. Build Command: vazio / None.
+4. Output Directory: vazio / None (não use public como Output Directory neste pacote).
+5. Install Command: npm install (ou deixe o padrão).
+6. Em Environment Variables, configure DATABASE_URL com a URL do banco Neon.
+7. Faça Redeploy após salvar as configurações.
+
+A API fica em /api/sala e os arquivos estáticos ficam na raiz.
